@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grocery Store</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    
+</head>
+<body style="background-color:palevioletred;">
+    <h1>Add New Product</h1>
+    <form method="POST">
+        <label for="pname">Product name:</label><br>
+        <input type="text" id="pname" name="pname"><br><br>
+        <label for="um">Unit:</label><br>
+        <input type="text" id="um" name="um"><br><br>
+        <label for="ppu">Price per unit:</label><br>
+        <input type="text" id="ppu" name="ppu"><br><br>
+        <input type="submit" value="Submit">
+        <button onclick="document.location='/display_products'">Products</button>
+    </form>
+
+
+
+</body>
+    
+</html>

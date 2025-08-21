@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>203fb0e1-f90e-4cdd-939b-cd478b975d3e</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <ProjectTypeGuids>{789894c7-04a9-4a11-a6b5-3f4435165112};{1b580a1a-fdb3-4b32-83e1-6407eb2722e6};{349c5851-65df-11da-9384-00065b846f21};{888888a0-9f3d-457c-b088-3a5042f75d52}</ProjectTypeGuids>
+    <StartupFile>runserver.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <LaunchProvider>Web launcher</LaunchProvider>
+    <WebBrowserUrl>http://localhost</WebBrowserUrl>
+    <OutputPath>.</OutputPath>
+    <SuppressCollectPythonCloudServiceFiles>true</SuppressCollectPythonCloudServiceFiles>
+    <Name>grocery_store</Name>
+    <RootNamespace>grocery_store</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="grocery_store\extensions.py" />
+    <Compile Include="grocery_store\main.py" />
+    <Compile Include="grocery_store\models\product.py" />
+    <Compile Include="grocery_store\views.py" />
+    <Compile Include="runserver.py" />
+    <Compile Include="grocery_store\__init__.py" />
+    <Compile Include="grocery_store\views_2.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="grocery_store\" />
+    <Folder Include="grocery_store\models\" />
+    <Folder Include="grocery_store\static\" />
+    <Folder Include="grocery_store\static\content\" />
+    <Folder Include="grocery_store\static\fonts\" />
+    <Folder Include="grocery_store\static\css\" />
+    <Folder Include="grocery_store\static\js\" />
+    <Folder Include="grocery_store\static\scripts\" />
+    <Folder Include="grocery_store\templates\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="grocery_store\static\js\debug.js" />
+    <Content Include="grocery_store\static\js\index.js" />
+    <Content Include="grocery_store\static\js\request.js" />
+    <Content Include="grocery_store\templates\base.html" />
+    <Content Include="grocery_store\templates\debug.html" />
+    <Content Include="grocery_store\templates\display_products.html" />
+    <Content Include="grocery_store\templates\index_product.html" />
+    <Content Include="grocery_store\static\css\style.css" />
+    <Content Include="grocery_store\templates\P_Details.html" />
+    <Content Include="grocery_store\templates\update.html" />
+    <Content Include="requirements.txt" />
+    <Content Include="grocery_store\static\content\bootstrap.css" />
+    <Content Include="grocery_store\static\content\bootstrap.min.css" />
+    <Content Include="grocery_store\static\content\site.css" />
+    <Content Include="grocery_store\static\fonts\glyphicons-halflings-regular.eot" />
+    <Content Include="grocery_store\static\fonts\glyphicons-halflings-regular.svg" />
+    <Content Include="grocery_store\static\fonts\glyphicons-halflings-regular.ttf" />
+    <Content Include="grocery_store\static\fonts\glyphicons-halflings-regular.woff" />
+    <Content Include="grocery_store\static\scripts\bootstrap.js" />
+    <Content Include="grocery_store\static\scripts\bootstrap.min.js" />
+    <Content Include="grocery_store\static\scripts\jquery-1.10.2.intellisense.js" />
+    <Content Include="grocery_store\static\scripts\jquery-1.10.2.js" />
+    <Content Include="grocery_store\static\scripts\jquery-1.10.2.min.js" />
+    <Content Include="grocery_store\static\scripts\jquery-1.10.2.min.map" />
+    <Content Include="grocery_store\static\scripts\jquery.validate-vsdoc.js" />
+    <Content Include="grocery_store\static\scripts\jquery.validate.js" />
+    <Content Include="grocery_store\static\scripts\jquery.validate.min.js" />
+    <Content Include="grocery_store\static\scripts\jquery.validate.unobtrusive.js" />
+    <Content Include="grocery_store\static\scripts\jquery.validate.unobtrusive.min.js" />
+    <Content Include="grocery_store\static\scripts\modernizr-2.6.2.js" />
+    <Content Include="grocery_store\static\scripts\respond.js" />
+    <Content Include="grocery_store\static\scripts\respond.min.js" />
+    <Content Include="grocery_store\static\scripts\_references.js" />
+    <Content Include="grocery_store\templates\about.html" />
+    <Content Include="grocery_store\templates\contact.html" />
+    <Content Include="grocery_store\templates\index_1.html" />
+    <Content Include="grocery_store\templates\layout.html" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.Web.targets" />
+  <!-- Specify pre- and post-build commands in the BeforeBuild and 
+       AfterBuild targets below. -->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <AutoAssignPort>True</AutoAssignPort>
+          <UseCustomServer>True</UseCustomServer>
+          <CustomServerUrl>http://localhost</CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}" User="">
+        <WebProjectProperties>
+          <StartPageUrl>
+          </StartPageUrl>
+          <StartAction>CurrentPage</StartAction>
+          <AspNetDebugging>True</AspNetDebugging>
+          <SilverlightDebugging>False</SilverlightDebugging>
+          <NativeDebugging>False</NativeDebugging>
+          <SQLDebugging>False</SQLDebugging>
+          <ExternalProgram>
+          </ExternalProgram>
+          <StartExternalURL>
+          </StartExternalURL>
+          <StartCmdLineArguments>
+          </StartCmdLineArguments>
+          <StartWorkingDirectory>
+          </StartWorkingDirectory>
+          <EnableENC>False</EnableENC>
+          <AlwaysStartWebServerOnDebug>False</AlwaysStartWebServerOnDebug>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

@@ -1,0 +1,21 @@
+
+{% block body %}
+<div>
+    <p>
+        <a href="{{url_for('index')}}">Home</a>
+    </p>
+    <h3> {{Details}} </h3>
+
+    {% if form %}
+    <form method="post" action="">
+        {{ form.csrf_token }}
+        {{ form.product_id }} {{ form.product_id }}
+        {{ form.product_name }} {{ form.product_name }}
+        {{ form.unit }} {{ form.unit }}
+        {{ form.price_per_unit }} {{ form.price_per_unit }}
+        <input type="submit" formaction="{{url_for('update_product', product_id=form.product_id)}}" value="Update" />
+        
+    </form>
+    {% endif %}
+</div>
+{% endblock %}

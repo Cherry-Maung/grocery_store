@@ -1,0 +1,30 @@
+Flask>=2.2.3
+
+@app.route('/get_table_data', methods=['GET'])
+def get_table_data():
+    cursor = db.execute('SELECT * FROM your_table_name')
+    data = cursor.fetchall()
+    return render_template('display_products.html', data=data)
+
+    <table>
+    <thead>
+        <tr>
+            <th>product_id</th>
+            <th>product_name</th>
+            <th>unit</th>
+            <th>price_per_unit</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for row in data %}
+        <tr>
+            <td>{{ row['product_id'] }}</td>
+            <td>{{ row['product_name'] }}</td>
+            <td>{{ row['unit'] }}</td>
+            <td>{{ row['price_per_unit'] }}</td>
+
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
